@@ -43,14 +43,16 @@ application code itself belongs in its own normal Git repository.
 
 ## Ingest Workflow
 
-1. Put a new source in `raw/unprocessed/`; never edit it in place.
-2. Bootstrap the destination bundle if it does not yet exist.
-3. Read the bundle `index.md` before reading individual concepts.
-4. Create or update only the concepts needed to integrate the source.
-5. Preserve existing source records and top-level body sections when updating
+1. Delete Windows Zone Identifier sidecar files (files named `*:Zone.Identifier`)
+   from `raw/unprocessed/` before processing sources.
+2. Put a new source in `raw/unprocessed/`; never edit it in place.
+3. Bootstrap the destination bundle if it does not yet exist.
+4. Read the bundle `index.md` before reading individual concepts.
+5. Create or update only the concepts needed to integrate the source.
+6. Preserve existing source records and top-level body sections when updating
    a concept. Mark superseded knowledge `deprecated`; do not silently erase it.
-6. Move the source to `raw/processed/` after successful integration.
-7. Rebuild indexes, run the linter, and add a dated entry to the bundle's
+7. Move the source to `raw/processed/` after successful integration.
+8. Rebuild indexes, run the linter, and add a dated entry to the bundle's
    ignored `log.md`.
 
 ## Application Workflow
