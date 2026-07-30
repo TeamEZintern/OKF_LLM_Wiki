@@ -7,7 +7,7 @@ Final answer to the prompt to create this repo.
 - Initialized Git and built a framework-neutral OKF v0.2 wiki harness.
 - Added ignored local bundle roots:
 - bundles/research/
-- bundles/applications/<app-name>/
+- bundles/applications/\<app-name>/
 - raw/unprocessed/, raw/processed/, and raw/assets/
 - .gitignore tracks only the directory skeleton via .gitkeep; generated concepts, PDFs, indexes, logs, raw sources, virtual environments, and caches remain local.
 
@@ -28,7 +28,7 @@ uv sync
 uv run python -m scripts.bootstrap_local_wiki bundles/research
 uv run python -m scripts.rebuild_indexes bundles/research
 uv run python -m scripts.lint_wiki bundles/research
-Place a paper in raw/unprocessed/, then direct an AI agent to follow AGENTS.md. It will build research concepts in bundles/research/; application-derived decisions and experiments belong in bundles/applications/<app-name>/.
+Place a paper in raw/unprocessed/, then direct an AI agent to follow AGENTS.md. It will build research concepts in bundles/research/; application-derived decisions and experiments belong in bundles/applications/\<app-name>/.
 
 
 ## Verified
