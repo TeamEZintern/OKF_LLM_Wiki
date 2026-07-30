@@ -1,0 +1,28 @@
+# Python tooling
+.venv/
+__pycache__/
+*.py[cod]
+.coverage
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# Local knowledge corpus. Keep only the directory markers that describe the
+# harness; all source material and generated OKF concepts stay local.
+/bundles/**
+!/bundles/
+!/bundles/.gitkeep
+!/bundles/research/
+!/bundles/research/.gitkeep
+!/bundles/applications/
+!/bundles/applications/.gitkeep
+
+/raw/**
+!/raw/
+!/raw/.gitkeep
+!/raw/unprocessed/
+!/raw/unprocessed/.gitkeep
+!/raw/processed/
+!/raw/processed/.gitkeep
+!/raw/assets/
+!/raw/assets/.gitkeep
